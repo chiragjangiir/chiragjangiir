@@ -1,0 +1,19 @@
+name: SVG Render Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify-svg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify boot.svg matches scripts/boot.py
+        run: |
+          python3 scripts/boot.py
+          git diff --exit-code assets/boot.svg
