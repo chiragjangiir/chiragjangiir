@@ -25,7 +25,9 @@ B.Tech · Computer Science and Engineering (AI & ML)
 A curated selection of things I build, maintain, and contribute to across AI systems, agent tooling, and developer infrastructure.
 
 ### Start Here
-- ☁️ [Cloud Vault](https://github.com/chiragjangiir/Cloud_Vault) — Secure, scalable cloud storage platform inspired by Google Drive with clean access control.
+- ☁️ [Cloud Vault](https://github.com/chiragjangiir/Cloud_Vault) — Secure, scalable cloud storage platform (Java 17, Spring Boot 3.5, PostgreSQL, Flyway) with server-side quota enforcement and end-to-end verification.
+- 🛡️ [litemigrate](https://github.com/chiragjangiir/litemigrate) — Zero-dependency Python CLI & engine making SQLite migrations safer via APFS/FICLONE shadow verification, canonical fingerprinting, and concurrency locks.
+- 🧠 [BatchZero](https://github.com/chiragjangiir/BatchZero) — Institutional intelligence platform built with Next.js 16, TypeScript, and SQLite.
 - 🎯 [internship_autopilot](https://github.com/chiragjangiir/internship_autopilot) — Human-in-the-loop AI application assistant: deep company research, verified outreach, and staged email delivery.
 - ⚙️ [wheelgap](https://github.com/wheelgap/wheelgap) — Fast preflight tool catching Python dependencies without wheels for ARM, Alpine, and free-threaded 3.14t.
 - 🤖 [DevAgent](https://github.com/knight22-21/DevAgent) — Terminal-first AI agent bridging product specifications with production codebases.
@@ -40,15 +42,12 @@ A curated selection of things I build, maintain, and contribute to across AI sys
 - 📊 [openllmetry](https://github.com/traceloop/openllmetry) — OpenTelemetry-based observability, tracing, and metric instrumentation for LLM workflows.
 
 #### Developer Tooling & Infrastructure
+- 🌐 [nhtsa-edge-api](https://github.com/AIKitLLC/nhtsa-edge-api) — Offline NHTSA vPIC VIN decoder & proxy gateway on Cloudflare Workers (TypeScript, Hono, Vitest).
+- 🧾 [simple-invoicing](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) — Free GST billing & invoicing web application with e-Way Bill validation workflows.
 - 🧪 [dex](https://github.com/exmergo/dex) — Agent-native analytics engineering toolkit for dbt: schema drift detection and transformation planning.
 - 📦 [pypa/build](https://github.com/pypa/build) — Core packaging frontend for building Python source trees into wheels and sdists.
 - ⚡ [anyio](https://github.com/agronholm/anyio) — High-level asynchronous concurrency and networking framework bridging asyncio and trio.
 - 🧩 [testcontainers-aws](https://github.com/manojkken/testcontainers-aws) — Deterministic cloud integration testing orchestrating LocalStack in containerized test suites.
-
-#### Media Engines & Web Systems
-- 🎬 [reframe](https://github.com/reframe-oss/reframe) — In-browser, client-side video editor powered by WebAssembly FFmpeg and accessible canvas rendering.
-- 🎥 [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) — Automated end-to-end video synthesis pipeline using LLM scripts, TTS, and timeline generation.
-- 🎵 [mutagen](https://github.com/quodlibet/mutagen) — Audio metadata processing engine supporting FLAC, MP3, and OGG stream operations.
 
 ## `03 / WORKING SET`
 
@@ -59,10 +58,10 @@ LLM integrations · RAG concepts · AI agents · machine learning · data analys
 CLI workflows · APIs · debugging · testing · observability · developer experience
 
 **Languages & foundations**  
-Python · Java · C++ · JavaScript · SQL · Git
+Python · Java · TypeScript · SQL · C++ · Git
 
 **Libraries & tools**  
-NumPy · Pandas · scikit-learn · Matplotlib · Jupyter · Docker · Vercel
+FastAPI · Spring Boot · React / Next.js · PostgreSQL · SQLite · Vitest · Pytest · Docker · Cloudflare Workers
 
 This is a map of the areas I work in, not a claim of equal depth across every tool.
 
