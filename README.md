@@ -42,6 +42,10 @@ A curated selection of things I build, maintain, and contribute to across AI sys
 - 📊 [openllmetry](https://github.com/traceloop/openllmetry) — OpenTelemetry-based observability, tracing, and metric instrumentation for LLM workflows.
 
 #### Developer Tooling & Infrastructure
+- 🛡️ [Clevis](https://github.com/nazarli-shabnam/clevis) — Security compliance, continuous evidence, and policy engine (FastAPI, PostgreSQL RLS, evidence bundles & remediation timelines).
+- 🧰 [toolism](https://github.com/rakeshnitb23/toolism) — Static analysis and MCP schema inspection/diff toolkit (Python CLI, JSON reporting, rule diagnostics).
+- 📝 [MarkReview](https://github.com/JackWilson-AI/MarkReview) — Technical & mathematical markdown review toolkit with Lean, SymPy, and Z3 verification checks (TypeScript, VS Code extension).
+- 🎬 [OpenShot](https://github.com/OpenShot/openshot-qt) — Cross-platform non-linear video editor (Python, Qt, C++ libopenshot).
 - 🌐 [nhtsa-edge-api](https://github.com/AIKitLLC/nhtsa-edge-api) — Offline NHTSA vPIC VIN decoder & proxy gateway on Cloudflare Workers (TypeScript, Hono, Vitest).
 - 🧾 [simple-invoicing](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) — Free GST billing & invoicing web application with e-Way Bill validation workflows.
 - 🧪 [dex](https://github.com/exmergo/dex) — Agent-native analytics engineering toolkit for dbt: schema drift detection and transformation planning.
