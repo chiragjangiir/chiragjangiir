@@ -43,6 +43,8 @@ A curated selection of things I build, maintain, and contribute to across AI sys
 
 #### Developer Tooling & Infrastructure
 - 🛡️ [Clevis](https://github.com/nazarli-shabnam/clevis) — Security compliance, continuous evidence, and policy engine (FastAPI, PostgreSQL RLS, evidence bundles & remediation timelines).
+- 🧭 [CaseLinker](https://github.com/mrinaalr/CaseLinker) — Public legal press-release collector & case graph pipeline (Python, RFC 9309 crawler policy, FastAPI, SQLite/PostgreSQL).
+- 🕶️ [QuietFrame](https://github.com/DresdenGman/QuietFrame) — Local perception and guidance toolkit for assistive wearable computing (Python, FastAPI, OpenCV).
 - 🧰 [toolism](https://github.com/rakeshnitb23/toolism) — Static analysis and MCP schema inspection/diff toolkit (Python CLI, JSON reporting, rule diagnostics).
 - 📝 [MarkReview](https://github.com/JackWilson-AI/MarkReview) — Technical & mathematical markdown review toolkit with Lean, SymPy, and Z3 verification checks (TypeScript, VS Code extension).
 - 🎬 [OpenShot](https://github.com/OpenShot/openshot-qt) — Cross-platform non-linear video editor (Python, Qt, C++ libopenshot).
@@ -84,6 +86,6 @@ This is a map of the areas I work in, not a claim of equal depth across every to
 
 [GitHub](https://github.com/chiragjangiir) · [Repositories](https://github.com/chiragjangiir?tab=repositories) · [Achievements](https://github.com/chiragjangiir?tab=achievements)
 
-<sub>Interested in practical AI, developer infrastructure, and open-source work that solves a real problem.</sub>
+<sub>Interested in practical AI, developer infrastructure, and open-source work that solves a real problem. Open to part-time engineering collaborations and OSS projects — reach out via GitHub issues/PRs.</sub>
 
 </div>
