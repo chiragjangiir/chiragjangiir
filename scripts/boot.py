@@ -28,9 +28,9 @@ SESSION = [
     ("cmd", "uptime"),
     ("out", [(0, "focus: AI/ML", TEXT), (18, "GenAI + developer tools", TEXT), (43, "open source", GREEN)]),
     ("cmd", "ls ~/work --sort=usefulness"),
-    ("out", [(0, "machine-learning", TEXT), (16, "projects", AMBER), (26, "experiments, evaluation, and data workflows", DIM)]),
-    ("out", [(0, "llm-systems", TEXT), (16, "agents", AMBER), (26, "practical GenAI and agent workflows", DIM)]),
-    ("out", [(0, "open-source", TEXT), (16, "upstream", AMBER), (26, "focused fixes, tests, and documentation", DIM)]),
+    ("out", [(0, "litemigrate", TEXT), (16, "sqlite", AMBER), (26, "zero-dep shadow migration & CAS verification", DIM)]),
+    ("out", [(0, "llm-systems", TEXT), (16, "agents", AMBER), (26, "practical GenAI, ML & evaluation tooling", DIM)]),
+    ("out", [(0, "open-source", TEXT), (16, "upstream", AMBER), (26, "bugfixes, tests, security & schema PRs", DIM)]),
     ("cmd", "cat ~/.plan"),
     ("out", [(0, "useful software, verified fixes, and contributions that hold up.", TEXT)]),
 ]
